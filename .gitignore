@@ -1,0 +1,8 @@
+# references
+BMAD-METHOD/
+
+# js / typescript
+node_modules/
+
+# python
+.venv/
