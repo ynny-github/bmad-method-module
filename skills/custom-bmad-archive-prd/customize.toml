@@ -1,0 +1,27 @@
+# DO NOT EDIT -- overwritten on every update.
+#
+# Workflow customization surface for custom-bmad-archive-prd.
+# Team overrides:     {project-root}/_bmad/custom/custom-bmad-archive-prd.toml
+# Personal overrides: {project-root}/_bmad/custom/custom-bmad-archive-prd.user.toml
+
+[workflow]
+
+activation_steps_prepend = []
+activation_steps_append = []
+
+# Persistent facts loaded on activation (e.g. project-context.md for better filename derivation).
+persistent_facts = [
+  "file:{project-root}/**/project-context.md",
+]
+
+# Archive destination path. Overrides the config variable for this skill only.
+prd_output_path = "{project-root}/docs/prd"
+
+# Fallback discovery path when planning_artifacts config variable is not set.
+planning_artifacts_path = "{project-root}/_bmad-output/planning-artifacts"
+
+# WIP markers treated as temporary annotations to remove.
+wip_markers = ["[DRAFT]", "[TODO]", "[NOTE]", "[FIXME]", "[WIP]"]
+
+# Command or prompt executed after the archive is written. Leave empty to skip.
+on_complete = ""

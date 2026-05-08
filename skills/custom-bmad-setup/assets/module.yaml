@@ -1,0 +1,13 @@
+code: custom-bmad
+name: "Custom BMad"
+description: "Custom workflow extensions for BMad Method"
+module_version: 1.0.0
+default_selected: false
+module_greeting: >
+  Your Custom BMad module is ready!
+  Run this again at any time to reconfigure a setting or update the module.
+
+prd_output_path:
+  prompt: "Where should archived PRDs be saved?"
+  default: "docs/prd"
+  result: "{project-root}/{value}"
