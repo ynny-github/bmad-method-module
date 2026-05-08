@@ -1,0 +1,26 @@
+{
+  "name": "bmad-method-custom-module",
+  "owner": {
+    "name": "Yuya Nagai"
+  },
+  "description": "Custom Module for BMad Method.",
+  "license": "MIT",
+  "homepage": "https://github.com/ynny-github/bmad-method-module",
+  "repository": "https://github.com/ynny-github/bmad-method-module",
+  "keywords": ["bmad", "custom", "prd", "archive"],
+  "plugins": [
+    {
+      "name": "custom-bmad",
+      "source": "./",
+      "description": "Custom Module for BMad Method",
+      "version": "1.0.0",
+      "author": {
+        "name": "Yuya Nagai"
+      },
+      "skills": [
+        "./skills/custom-bmad-setup",
+        "./skills/custom-bmad-archive-prd"
+      ]
+    }
+  ]
+}
